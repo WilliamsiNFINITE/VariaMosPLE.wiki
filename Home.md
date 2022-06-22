@@ -65,7 +65,7 @@ To run the mutation tests you can use the command :
 stryker run
 ```
 
-Mutation testing can take a while depending on the hardware, the number of tests and mutant. With my current configuration, 67 tests and 2600 mutants the running time was 4h.  
+Mutation testing can take a while depending on the hardware, the number of tests and mutant. With my [current configuration](https://github.com/WilliamsiNFINITE/VariaMosPLE/wiki#more), 67 tests and 2600 mutants the running time was 4h.  
 
 To reduce the running time, try to run mutation tests on specific directory. For example, to use the mutants in /src/Addons/ use the command : 
 
