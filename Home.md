@@ -104,12 +104,12 @@ To see more options, please visit the [official documentation](https://docs.cypr
 # More
 
 <details>
-  <summary>Configuration used for the mutation tests</summary>
+  <summary>Click to see the configuration used for the mutation tests</summary>
 
-     * Windows 10 Famille 64 bits
-     * AMD Ryzen 7 5800H (Octo-Core 3.2 GHz / 4.4 GHz Turbo - 16 Threads - Cache 16 Mo)
-     * NVIDIA GeForce RTX 3050 Ti Studio 4Go GDDR6
-     * 16 Go DDR4
+     - Windows 10 Famille 64 bits
+     - AMD Ryzen 7 5800H (Octo-Core 3.2 GHz / 4.4 GHz Turbo - 16 Threads - Cache 16 Mo)
+     - NVIDIA GeForce RTX 3050 Ti Studio 4Go GDDR6
+     - 16 Go DDR4
 
 [Full configuration](https://www.ldlc.com/fiche/PB00475679.html?offerId=AR202106070108)
 </details>
