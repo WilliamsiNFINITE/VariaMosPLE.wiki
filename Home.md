@@ -119,6 +119,7 @@ To see more options, please visit the [official documentation](https://docs.cypr
 Contact me for any question : 
 
 [By mail](williams.hoarau@ensta-bretagne.org)
+
 [By Linkedin](https://www.linkedin.com/in/whoarau)
 
 
