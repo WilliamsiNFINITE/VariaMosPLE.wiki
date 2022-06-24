@@ -69,7 +69,7 @@ Mutation testing can take a while depending on the hardware, the number of tests
 
 To reduce the running time, try to run mutation tests on specific directory. For example, to use the mutants in /src/Addons/ use the command : 
 
-stryker run --mutate src/Addons/*.ts  
+stryker run --mutate src/Addons/**/*.ts  
 
 To see more options, please visit the [official documentation](https://stryker-mutator.io/docs/stryker-js/configuration/) on the Stryker website.
 
