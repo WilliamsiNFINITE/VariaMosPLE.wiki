@@ -220,7 +220,7 @@ The stryker config file is stryker.conf.json
 
 Contact me for any question : 
 
-[By mail](williams.hoarau@ensta-bretagne.org)
+[By mail](mailto:williams.hoarau@ensta-bretagne.org)
 
 [By Linkedin](https://www.linkedin.com/in/whoarau)
 
