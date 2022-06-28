@@ -17,13 +17,13 @@ As shown below, when the jobs is complete, the console will print a small report
  
 ![image](https://user-images.githubusercontent.com/91114817/176143480-bde39fa5-44a1-44bc-9692-50ddc5c02e0d.png)
 
-Moreover, megalinter will produce artifacts which consist in a zip file containing a report for each linter used during the job as depicted below. Github Actions can also run our tests suites before building and deploying VariaMos if required.
+Moreover, megalinter will produce artifacts which consist in a zip file containing a report for each linter used during the job as depicted below. Finally, Github Actions can also run our tests suites before building and deploying VariaMos if required.
 
 
 ![image](https://user-images.githubusercontent.com/91114817/176144524-e67ec756-59aa-4362-af39-fa4a18c746f8.png)
 
 
-It is possible to choose when to run the workflows. In the file .github/workflows/main_VariaMos.yaml, the workflow will be executed on each push on the branch 'main'. 
+It is possible to choose when to run the workflows. For instance, in the file .github/workflows/main_VariaMos.yaml, the workflow will be executed on each push on the branch 'main' or will be executed manually. 
 
 ```yaml
 on:
@@ -36,7 +36,7 @@ on:
 If you clone or fork this repository, you will have to manually activate Github Actions. 
 Go to the dedicated tab 'Actions' then click on 'I understand my workflows, go ahead and enable them'.  
 
-Then you will be able to run workflows when specified and with workflow_dispatch, you can manually run a workflow
+Then you will be able to run the different workflows
 
 ![image](https://user-images.githubusercontent.com/91114817/176147027-4df339d3-2669-4be4-aca4-5846bf587a4a.png)
 
@@ -50,7 +50,7 @@ Then you will be able to run workflows when specified and with workflow_dispatch
 
 ### Clone directory
 
-You can clone this repository with this command installed):
+You can clone this repository with this command :
 ```console
 git clone https://github.com/WilliamsiNFINITE/VariaMosPLE.git
 ```
