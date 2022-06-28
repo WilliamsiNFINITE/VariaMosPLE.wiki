@@ -92,6 +92,8 @@ To specify a directory in which you want to execute the tests use the option --t
 npm test -- --testMatch '**/src/Addons/**/?(*.)+(test).[tj]s?(x)'
 ```
 
+Once the tests with coverage are done, you can visit the report at /coverage/lcov-report/index.html
+
 To see more options, please visit the [official documentation](https://jestjs.io/docs/cli#options) on the Jest website.
 
 ## Launching Mutation Tests with [Stryker](https://stryker-mutator.io/)
@@ -107,6 +109,8 @@ Mutation testing can take a while depending on the hardware, the number of tests
 To reduce the running time, try to run mutation tests on specific directory. For example, to use the mutants in /src/Addons/ use the command : 
 
 stryker run --mutate src/Addons/**/*.ts  
+
+Once the mutation tests are done you can consult the report at /reports/mutation/mutation.html
 
 To see more options, please visit the [official documentation](https://stryker-mutator.io/docs/stryker-js/configuration/) on the Stryker website.
 
@@ -137,6 +141,32 @@ cypress run --headed --no-exit
 
 To see more options, please visit the [official documentation](https://docs.cypress.io/guides/guides/command-line#Commands) on the Cypress website.
 
+## Configuration
+
+### Jest
+
+Jest covarage rules can be modified in the file package.json. It allows the unit test job () to fail and to prevent the built and deployment of the application if the requirements are not met.
+
+```json
+  "jest": {
+    "coverageThreshold": {
+      "global": {
+        "branches": 1,
+        "functions": 1,
+        "lines": 1,
+        "statements": 1
+      }
+    }
+  },
+```
+
+### Cypress
+
+The cypress config file is cypress.json
+
+### Stryker
+
+The stryker config file is stryker.conf.json
 
 # More
 
