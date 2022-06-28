@@ -11,6 +11,37 @@ Core developer: The primary function is to create, modify or extend the core cap
 This wiki shows how to setup the developping environment to be able in particular to run the different tests for the application.
 
 ## Setup
+
+### Github Actions
+
+Github Actions is used to complete static analisis of the code. In this project, the jobs megalinter and sonarcloud will verify different elements like synthax errors, code standards, code smells, etc... 
+As shown below, when the jobs is complete, the console will print a small report to give the status of the code. 
+ 
+![image](https://user-images.githubusercontent.com/91114817/176143480-bde39fa5-44a1-44bc-9692-50ddc5c02e0d.png)
+
+Moreover, megalinter will produce artifacts which consist in a zip file containing a report for each linter used during the job. Github Actions can also run our tests suites before building and deploying VariaMos if required.
+
+
+![image](https://user-images.githubusercontent.com/91114817/176144524-e67ec756-59aa-4362-af39-fa4a18c746f8.png)
+
+
+It is possible to choose when to run the workflows. In the file .github/workflows/main_VariaMos.yaml, the workflow will be executed on each push on the branch 'main'. 
+
+```yaml
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+```
+
+If you clone or fork this repository, you will have to manually activate Github Actions. 
+Go to the dedicated tab 'Actions' then click on activate. 
+
+
+
+#### 
+
 ### Clone directory
 
 You can clone this repository with this command :
