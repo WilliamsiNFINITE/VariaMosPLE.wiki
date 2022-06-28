@@ -43,9 +43,14 @@ Then you will be able to run workflows when specified and with workflow_dispatch
 
 ## Setup
 
+### Prerequisite
+
+- [Git](https://git-scm.com/) 
+- [Node.js](https://nodejs.org/en/)
+
 ### Clone directory
 
-You can clone this repository with this command :
+You can clone this repository with this command installed):
 ```console
 git clone https://github.com/WilliamsiNFINITE/VariaMosPLE.git
 ```
