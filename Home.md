@@ -149,7 +149,7 @@ Once the E2E tests are done, you will find a video in the folder /cypress/videos
 
 ### Jest
 
-Jest covarage rules can be modified in the file package.json. It allows the unit test job () to fail and to prevent the built and deployment of the application if the requirements are not met.
+Jest covarage rules can be modified in the file package.json. It allows the unit test job (unit_integration_tests) to fail and to prevent the built and deployment of the application if the requirements are not met.
 
 ```json
   "jest": {
