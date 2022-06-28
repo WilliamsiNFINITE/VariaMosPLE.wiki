@@ -10,9 +10,7 @@ Core developer: The primary function is to create, modify or extend the core cap
 
 This wiki shows how to setup the developping environment to be able in particular to run the different tests for the application.
 
-## Setup
-
-### Github Actions
+## Github Actions
 
 Github Actions is used to complete static analisis of the code. In this project, the jobs megalinter and sonarcloud will verify different elements like synthax errors, code standards, code smells, etc... 
 As shown below, when the jobs is complete, the console will print a small report to give the status of the code. 
@@ -36,11 +34,14 @@ on:
 ```
 
 If you clone or fork this repository, you will have to manually activate Github Actions. 
-Go to the dedicated tab 'Actions' then click on activate. 
+Go to the dedicated tab 'Actions' then click on 'I understand my workflows, go ahead and enable them'.  
+
+Then you will be able to run workflows when specified and with workflow_dispatch, you can manually run a workflow
+
+![image](https://user-images.githubusercontent.com/91114817/176147027-4df339d3-2669-4be4-aca4-5846bf587a4a.png)
 
 
-
-#### 
+## Setup
 
 ### Clone directory
 
