@@ -92,9 +92,9 @@ To specify a directory in which you want to execute the tests use the option --t
 npm test -- --watchAll --testMatch '**/src/Addons/**/?(*.)+(test).[tj]s?(x)'
 ```
 
-Once the tests with coverage are done, you can visit the report at /coverage/lcov-report/index.html
-
 To see more options, please visit the [official documentation](https://jestjs.io/docs/cli#options) on the Jest website.
+
+Once the tests with coverage are done, you can visit the report at /coverage/lcov-report/index.html
 
 ## Launching Mutation Tests with [Stryker](https://stryker-mutator.io/)
 
