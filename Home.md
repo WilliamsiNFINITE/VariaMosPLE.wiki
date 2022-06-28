@@ -89,7 +89,7 @@ npm test -- --watchAll --coverage
 To specify a directory in which you want to execute the tests use the option --testMatch 'my_directory'. For example, to use the tests in /src/Addons/ use the command : 
 
 ```console
-npm test -- --testMatch '**/src/Addons/**/?(*.)+(test).[tj]s?(x)'
+npm test -- --watchAll --testMatch '**/src/Addons/**/?(*.)+(test).[tj]s?(x)'
 ```
 
 Once the tests with coverage are done, you can visit the report at /coverage/lcov-report/index.html
