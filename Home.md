@@ -17,7 +17,7 @@ As shown below, when the jobs is complete, the console will print a small report
  
 ![image](https://user-images.githubusercontent.com/91114817/176143480-bde39fa5-44a1-44bc-9692-50ddc5c02e0d.png)
 
-Moreover, megalinter will produce artifacts which consist in a zip file containing a report for each linter used during the job. Github Actions can also run our tests suites before building and deploying VariaMos if required.
+Moreover, megalinter will produce artifacts which consist in a zip file containing a report for each linter used during the job as depicted below. Github Actions can also run our tests suites before building and deploying VariaMos if required.
 
 
 ![image](https://user-images.githubusercontent.com/91114817/176144524-e67ec756-59aa-4362-af39-fa4a18c746f8.png)
