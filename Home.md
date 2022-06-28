@@ -14,9 +14,40 @@ This wiki shows how to setup the developping environment to be able in particula
 
 Github Actions is used to complete static analisis of the code. In this project, the jobs megalinter and sonarcloud will verify different elements like synthax errors, code standards, code smells, etc... 
 As shown below, when the jobs is complete, the console will print a small report to give the status of the code. 
- 
-![image](https://user-images.githubusercontent.com/91114817/176143480-bde39fa5-44a1-44bc-9692-50ddc5c02e0d.png)
 
+```console
+
++----SUMMARY-----+--------------------------+---------------+-------+-------+--------+--------------+
+| Descriptor     | Linter                   | Mode          | Files | Fixed | Errors | Elapsed time |
++----------------+--------------------------+---------------+-------+-------+--------+--------------+
+| ✅ ACTION      | actionlint               | list_of_files |     3 |       |      0 |        0.03s |
+| ❌ COPYPASTE   | jscpd                    | project       |   n/a |       |     36 |        3.18s |
+| ✅ CREDENTIALS | secretlint               | project       |   n/a |       |      0 |         1.2s |
+| ❌ CSS         | stylelint                | list_of_files |     6 |     5 |      1 |        1.41s |
+| ✅ DOCKERFILE  | dockerfilelint           | file          |     1 |       |      0 |        0.27s |
+| ✅ DOCKERFILE  | hadolint                 | file          |     1 |       |      0 |        0.07s |
+| ✅ GIT         | git_diff                 | project       |   n/a |       |      0 |        0.05s |
+| ❌ HTML        | htmlhint                 | list_of_files |     2 |       |      6 |         0.3s |
+| ❌ JAVASCRIPT  | eslint                   | list_of_files |     3 |     0 |      6 |        3.55s |
+| ❌ JAVASCRIPT  | standard                 | list_of_files |     3 |     2 |      1 |        2.22s |
+| ✅ JSON        | eslint-plugin-jsonc      | list_of_files |     7 |     1 |      0 |         2.7s |
+| ❌ JSON        | jsonlint                 | file          |     7 |       |      1 |        2.34s |
+| ✅ JSON        | prettier                 | list_of_files |     7 |     4 |      0 |        1.79s |
+| ✅ JSON        | v8r                      | file          |     7 |       |      0 |        9.22s |
+| ✅ MARKDOWN    | markdownlint             | list_of_files |     1 |     0 |      0 |        0.42s |
+| ✅ MARKDOWN    | markdown-link-check      | list_of_files |     1 |       |      0 |        1.52s |
+| ✅ MARKDOWN    | markdown-table-formatter | list_of_files |     1 |     0 |      0 |         0.3s |
+| ❌ SPELL       | cspell                   | list_of_files |    84 |       |    426 |        3.78s |
+| ✅ SPELL       | misspell                 | list_of_files |    84 |     9 |      0 |        0.14s |
+| ✅ TSX         | eslint                   | list_of_files |    34 |     3 |      0 |        5.08s |
+| ✅ TYPESCRIPT  | eslint                   | list_of_files |    25 |     0 |      0 |        3.32s |
+| ❌ TYPESCRIPT  | standard                 | list_of_files |    25 |    24 |      1 |        4.91s |
+| ✅ YAML        | prettier                 | list_of_files |     3 |     3 |      0 |        0.69s |
+| ✅ YAML        | v8r                      | file          |     3 |       |      0 |        2.39s |
+| ✅ YAML        | yamllint                 | list_of_files |     3 |       |      0 |         0.2s |
++----------------+--------------------------+---------------+-------+-------+--------+--------------+
+```
+ 
 Moreover, megalinter will produce artifacts which consist in a zip file containing a report for each linter used during the job as depicted below. Finally, Github Actions can also run our tests suites before building and deploying VariaMos if required.
 
 
