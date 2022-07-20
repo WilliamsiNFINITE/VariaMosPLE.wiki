@@ -149,7 +149,7 @@ cd .\VariaMosPLE\
 ```
 
 ```console
-git checkout origin/unit_testing
+git checkout origin/main
 ```
 
 ```console
