@@ -71,7 +71,7 @@ Moreover, you will have the possibility to see a screenshot or a video of what w
 
 ## More
 
-You can take a look to [my youtube videos](youtube) that explains this page.
+You can take a look to [my youtube videos](youtube) that explains this page with more details.
 
 
 
