@@ -2,6 +2,7 @@
 
 Cypress dashboard can be used to track the results from the tests run by cypress in Github Action or locally.
 Here is the link to be added to the dashboard (expires on 19 August 2022) : https://dashboard.cypress.io/invitation/8a5232bc-eeb0-4255-a9e3-bebbfc68cce8
+
 For any request, [send me a mail](mailto:williams.hoarau@ensta-bretagne.org)
 
 
