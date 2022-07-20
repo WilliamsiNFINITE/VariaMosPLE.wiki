@@ -12,6 +12,8 @@ This wiki shows how to setup the developping environment to be able in particula
 
 ## Github Actions
 
+### General informations
+
 Github Actions is used to complete static analisis of the code. In this project, the jobs megalinter and sonarcloud will verify different elements like synthax errors, code standards, code smells, etc... 
 As shown below, when the jobs is complete, the console will print a small report to give the status of the code. 
 
@@ -71,6 +73,42 @@ Then you will be able to run the different workflows
 
 ![image](https://user-images.githubusercontent.com/91114817/176147027-4df339d3-2669-4be4-aca4-5846bf587a4a.png)
 
+### Jobs
+
+Each following jobs can be found in the file .github/workflows/main_VariaMos.yaml
+
+#### megalinter
+
+There are the differents steps in this jobs : 
+- _Checkout Code_, to checkout the code 
+- _Dependencies_, to install the dependencies
+- _Megalinter_, to analyse ('lint') the code
+- _Archive production artifacts_, to create the downloadable artifacts which contain the report for each linter that has been used during the analysis
+- _Create Pull Request with applied fixes_ & _Create PR output_, to create a pull request 
+- _Prepare commit_ & _Commit and push applied linter fixes_, to commit
+
+In this job, you can set env variables to configure the analysis. For instance, to enable only eslint for typescript the syntax will be the following :  
+
+```yaml
+jobs:
+  megalinter:
+    name: MegaLinter
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+#...
+      - name: Dependencies
+#...
+      - name: MegaLinter
+        env:
+          ENABLE_LINTERS: TYPESCRIPT_ES
+```
+
+To learn more about how to configure megalinter please visit [Megalinter official documentation](https://oxsecurity.github.io/megalinter/latest/configuration/).
+
+#### sonarcloud
+
+#### unit_integration_tests
 
 ## Setup
 
