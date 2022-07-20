@@ -77,6 +77,7 @@ Then you will be able to run the different workflows
 
 Each following jobs can be found in the file .github/workflows/main_VariaMos.yaml
 
+
 #### megalinter
 
 There are the differents steps in this jobs : 
@@ -108,8 +109,24 @@ To learn more about how to configure megalinter please visit [Megalinter officia
 
 #### sonarcloud
 
+This job is used to keep the quality gate updated after each workflow
+
 #### unit_integration_tests
 
+This job will run the unit & integration tests with coverage
+
+#### e2e_test
+
+This job will run the end-to-end tests with cypress. 
+To record the tests, it is necessary to have a secret key in your github project. Visit the [Github documentation](https://docs.github.com/en/actions/security-guides/encrypted-secrets) for more information about it.
+
+#### build
+
+This job builds the app
+
+#### deploy
+
+This jobs deploys the app
 ## Setup
 
 ### Prerequisite
