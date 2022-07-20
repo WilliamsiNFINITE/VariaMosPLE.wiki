@@ -41,13 +41,33 @@ All runs can be found [there]( https://dashboard.cypress.io/projects/uzvtfu/runs
 
 After the test suites are run locally or on Github Actions, cypress will give a link to the run as shown bellow :
 
-https://user-images.githubusercontent.com/91114817/179968731-706811df-5322-4180-a97d-9ebab0472113.mp4
+```console
+
+====================================================================================================
+  (Run Finished)
+SpecTestsPassingFailingPendingSkipped
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │✖documentation.spec.js01:3417134--│
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+✖1 of 1 failed (100%)01:3417134--
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+  Recorded Run: https://dashboard.cypress.io/projects/uzvtfu/runs/16
+Error: Cypress tests: 4 failed
+
+```
 
 After clicking on the link, you will be taken to a webpage similar to the following, where you will have an overview with the failing tests : 
 
 ![image](https://user-images.githubusercontent.com/91114817/179969999-3970a7f3-f711-4663-aa01-933b0bfbb927.png)
 
-There is  
+If you click on one error, you can directly open github to the line that is responsible for it :  
+
+![image](https://user-images.githubusercontent.com/91114817/179971497-52b143d0-d55e-4f83-8d49-c43e8220715f.png)
+
+Moreover, you will have the possibility to see a screenshot or a video of what went wrong : 
+
+![image](https://user-images.githubusercontent.com/91114817/179971743-6a41513a-41ee-4a4a-a8de-b627cfb8135b.png)
+
 
 
 
