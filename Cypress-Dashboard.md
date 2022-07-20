@@ -68,6 +68,9 @@ Moreover, you will have the possibility to see a screenshot or a video of what w
 
 ![image](https://user-images.githubusercontent.com/91114817/179971743-6a41513a-41ee-4a4a-a8de-b627cfb8135b.png)
 
+## More
+
+You can take a look to [my youtube videos](youtube) that explains this page.
 
 
 
