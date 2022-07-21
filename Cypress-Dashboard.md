@@ -20,7 +20,7 @@ npm install
 To run the end-to-end tests locally with cypress you need to run the following commands
 
 ```command
-cypress run --record --key 39e6749b-822a-4c03-8157-1c881620f6ef
+npx cypress run --record --key 39e6749b-822a-4c03-8157-1c881620f6ef
 ``` 
 
 Make sure the application is running in an other terminal with the command
