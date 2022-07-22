@@ -126,7 +126,7 @@ This job builds the app
 
 #### deploy
 
-This jobs deploys the app
+This job deploys the app
 ## Setup
 
 ### Prerequisite
@@ -156,7 +156,7 @@ git checkout origin/main
 npm install
 ```
 
-## Launching Unit Tests with [Jest](https://jestjs.io/)
+## Unit Tests with [Jest](https://jestjs.io/)
 
 To run the tests related to modified files since the last commit use the command :
 ```console
@@ -182,7 +182,7 @@ To see more options, please visit the [official documentation](https://jestjs.io
 
 Once the tests with coverage are done, you can visit the report at /coverage/lcov-report/index.html
 
-## Launching Mutation Tests with [Stryker](https://stryker-mutator.io/)
+## Mutation Tests with [Stryker](https://stryker-mutator.io/)
 
 To run the mutation tests you can use the command : 
 
@@ -204,7 +204,7 @@ To see more options, please visit the [official documentation](https://stryker-m
 Once the mutation tests are done you can consult the report at /reports/mutation/mutation.html
 
 
-## Launching E2E Tests with [Cypress](https://www.cypress.io/)
+## End-to-End Tests with [Cypress](https://www.cypress.io/)
 
 To run the end-to-end tests you have to start the application with the command : 
 
@@ -231,6 +231,27 @@ To see more options, please visit the [official documentation](https://docs.cypr
 
 Once the E2E tests are done, you will find a video in the folder /cypress/videos
 
+### Testing Playground
+
+I highly recommand using [Testing Playground](https://testing-playground.com/) when coding end-to-end test with cypress. It has a Firefox and Chrome extension so you can have 'good testing practices' and avoid mistakes. On the example below, the suggested query is 
+
+```typescript
+screen.getByRole('listitem', {
+  name: /project management/i
+})
+``` 
+We should write this in our cypress test as :
+
+```typescript
+cy.findByRole('listitem', {
+  name: /project management/i
+})
+``` 
+
+![image](https://user-images.githubusercontent.com/91114817/180399758-a394a778-390e-4407-b8a2-9e7aa3c8a2ab.png)
+
+
+
 ### Cypress Dashboard
 
 
@@ -251,9 +272,7 @@ npx cypress run --record --key 39e6749b-822a-4c03-8157-1c881620f6ef
 Make sure the application is running in an other terminal with the command
 ```comand
 npm start
-```
- 
-I also suggest to refer to [this page](https://github.com/WilliamsiNFINITE/VariaMosPLE/wiki#launching-e2e-tests-with-cypress) of the wiki about the tests. 
+``` 
 
 ##### Github Action
 
