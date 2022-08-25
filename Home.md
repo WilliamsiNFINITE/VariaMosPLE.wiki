@@ -203,6 +203,19 @@ Moreover, you will have the possibility to see a screenshot or a video of what w
 You can take a look to [my youtube videos](https://youtu.be/PN-RaTo1iD0) which will give you more details.
 
 
+
+## Acceptance Tests with [Jest-cucumber](https://github.com/bencompton/jest-cucumber#readme)
+
+Because it uses jest test runner, to run the acceptance test, you can use the same command to run the unit and integration tests :
+
+```console
+npm test
+```
+Be concious that there are two different files to modify for one test. There is a *.feature file in which you will find the instruction for the test written in Gerhkin syntax and one *.specs.js file in which you will find the corresponding instruction written in javascript. 
+Note that, in the *.feature files, only scenarios with the label @included will be tested. 
+
+You can find more information on the Gherkin syntax [here](https://cucumber.io/docs/gherkin/)
+
 ## Configuration
 
 ### Jest
@@ -308,7 +321,7 @@ Then you will be able to run the different workflows
 
 ### Jobs
 
-Each following jobs can be found in the file .github/workflows/main_VariaMos.yaml
+Each following jobs can be found in the file .github/workflows/main_VariaMos.yaml. The easiest way to disable a job is to comment it.
 
 
 #### megalinter
